@@ -1,1 +1,18 @@
-Welcome to the AI-Study-NTHU-YH wiki!
+# AI Study Group (NTHU YueHan) | 清華大學月涵 AI 應用讀書會
+
+Welcome to the **AI-Study-NTHU-YH Wiki!** 🎯  
+This Wiki serves as a knowledge hub for sharing **AI-related insights, study notes, and applications**.
+
+歡迎來到 **AI-Study-NTHU-YH Wiki** 🎯  
+這裡是一個**共享 AI 技術新知、讀書筆記與應用經驗**的知識平台。
+
+---
+
+## 📌 What You'll Find Here | 你會在這裡找到：
+- 📚 [AI books & paper summaries](AI-Books-and-Papers) | **AI 相關書籍與論文摘要**
+- 🚀 [AI project experiences](AI-Project-Experiences) | **AI 應用實作經驗**
+- 🔬 [Technical discussions and implementations](Technical-Discussions) | **技術討論與應用實踐**
+- 🎥 [AI Learning Resources](AI-Resources) | **AI 學習資源（影片、工具、文件）**
+
+Feel free to contribute and explore!  
+歡迎參與、分享與探索！🚀
