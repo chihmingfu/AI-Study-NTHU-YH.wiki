@@ -12,7 +12,7 @@ This Wiki serves as a knowledge hub for sharing **AI-related insights, study not
 - 📚 [AI books & paper summaries](AI-Books-and-Papers) | **AI 相關書籍與論文摘要**
 - 🚀 [AI project experiences](AI-Project-Experiences) | **AI 應用實作經驗**
 - 🔬 [Technical discussions and implementations](Technical-Discussions) | **技術討論與應用實踐**
-
+- 🎥 [AI Learning Resources](AI-Resources) | **AI 學習資源（影片、工具、文件）**
 
 Feel free to contribute and explore!  
 歡迎參與、分享與探索！🚀
