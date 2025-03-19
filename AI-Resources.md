@@ -7,5 +7,8 @@
   - **內容**：分享如何使用 AI 工具，適合 AI 研究與開發者參考。
   - **Summary** [OpenAI‐Researcher‐Insights](OpenAI‐Researcher‐Insights) 
 
+- [🔗 GTC M](https://www.youtube.com/watch?v=_waPvOwL9Z8)  
+  - GTC March 2025 Keynote with NVIDIA CEO Jensen Huang
+  - **Summary** [GTC-2025-summary](GTC-2025-summary) 
 
 ## 🔧 AI 工具與資源
