@@ -15,7 +15,7 @@ This Wiki serves as a knowledge hub for sharing **AI-related insights, study not
 - 🔬 [Technical discussions and implementations](Technical-Discussions) | **技術討論與應用實踐**
 
 活動初步規劃
-| 活動內容                                | 完整日期       | 星期     |
+| 活動內容                                | 日期       | 星期     |
 |-----------------------------------------|--------------|---------|
 | AI讀書會(學習與讀書心得分享)(實體)     | 2025/05/01  | Thursday |
 | AI讀書會(AI應用分享)(實體)            | 2025/06/26  | Thursday |
