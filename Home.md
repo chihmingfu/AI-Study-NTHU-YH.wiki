@@ -14,14 +14,14 @@ This Wiki serves as a knowledge hub for sharing **AI-related insights, study not
 - 🚀 [AI project experiences](AI-Project-Experiences) | **AI 應用實作經驗**
 - 🔬 [Technical discussions and implementations](Technical-Discussions) | **技術討論與應用實踐**
 
-活動初步規劃
+活動初步規劃 (清大台達館601會議室)
 | 活動內容                                | 日期       | 星期     |
 |-----------------------------------------|--------------|---------|
-| AI讀書會(學習與讀書心得分享)(實體)     | 2025/05/01  | Thursday |
-| AI讀書會(AI應用分享)(實體)            | 2025/06/26  | Thursday |
-| AI讀書會(聚餐與AI心得分享)(實體)      | 2025/09/04  | Thursday |
-| AI讀書會(線上讀書會心得分享)(線上)    | 2025/10/02  | Thursday |
-| AI讀書會(線上讀書會心得分享)(線上)    | 2025/11/27  | Thursday |
+| AI讀書會(學習與讀書心得分享)(實體線上)     | 2025/05/01  | Thursday |
+| AI讀書會(學習與讀書心得分享)(實體線上)     | 2025/06/26  | Thursday |
+| AI讀書會(學習與讀書心得分享)(實體線上)     | 2025/09/04  | Thursday |
+| AI讀書會(學習與讀書心得分享)(實體線上)     | 2025/10/02  | Thursday |
+| AI讀書會(學習與讀書心得分享)(實體線上)     | 2025/11/27  | Thursday |
 
 Feel free to contribute and explore!  
 歡迎參與、分享與探索！🚀
