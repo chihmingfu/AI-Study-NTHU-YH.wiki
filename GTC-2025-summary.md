@@ -70,38 +70,98 @@
 
 ---
 
-NVIDIA GTC 2025 技術細節整理  
+**NVIDIA GTC 2025 技術細節整理**  
 
-1. Blackwell 架構技術細節  
-Blackwell GPU（B200）採用雙 GPU 設計（2 顆 GPU die），內建 NVLink 72 互連，單機架可擴展至 570 TB/s 記憶體頻寬，具備 FP8 計算精度以提升推理效能，並引入 FP4 量化技術以降低推理能耗。標準配置為 8 GPU 設計，透過 NVLink 8 互連。  
+### **1. Blackwell 架構技術細節**  
+- **Blackwell GPU（B200）**  
+  - **雙 GPU 設計**（2 顆 GPU die）  
+  - **NVLink 72 互連**，單機架記憶體頻寬達 **570 TB/s**  
+  - **FP8 計算精度**，提升推理效能  
+  - **FP4 量化**，降低推理能耗  
+  - **8 GPU 配置**，透過 NVLink 8 互連  
 
-Blackwell Ultra 預計 2025 Q4 推出，搭載 NVLink 72 + FP4 進一步提升推理效能，記憶體容量增強 1.5 倍，相較 Hopper，推理效能提升 40 倍。  
+- **Blackwell Ultra（2025 Q4）**  
+  - **NVLink 72 + FP4** 進一步提升推理效能  
+  - 記憶體容量提升 **1.5 倍**  
+  - 推理效能相較 **Hopper 提升 40 倍**  
 
-Vera Rubin（2026）將導入 NVLink 144，記憶體頻寬翻倍，使用 HBM4 記憶體，搭載 CX9 SmartNIC 並整合全新 Grace CPU（效能提升 2 倍）。  
+- **Vera Rubin（2026）**  
+  - **NVLink 144**，記憶體頻寬翻倍  
+  - **HBM4 記憶體**，效能提升  
+  - **CX9 SmartNIC 整合**  
+  - **全新 Grace CPU**，效能提升 **2 倍**  
 
-Vera Rubin Ultra（2027）將進一步升級至 NVLink 576，記憶體頻寬達 4.6 PB/s，推理效能相較 Blackwell 提升 15 倍，單機架功耗達 600kW，專為超大規模 AI 計算設計。  
+- **Vera Rubin Ultra（2027）**  
+  - **NVLink 576**，記憶體頻寬達 **4.6 PB/s**  
+  - **推理效能相較 Blackwell 提升 15 倍**  
+  - **單機架 600kW**，適用於超大規模 AI 計算  
 
-2. AI 工廠架構（AI Factories）  
-AI 工廠採用 NVLink 72 架構，使所有 GPU 共享記憶體頻寬（570 TB/s），降低推理計算延遲。Omniverse Blueprint 數字孿生模擬技術用於 AI 工廠建設，提升冷卻效率與網路拓撲最佳化。  
+---
 
-AI 工廠與傳統數據中心相比，Hopper AI 工廠（100MW）推理產能約 300M tokens/s，而 Blackwell AI 工廠（100MW）推理產能提升 25 倍，NVLink 72 與 FP4 進一步降低 AI 計算能耗。  
+### **2. AI 工廠架構（AI Factories）**  
+- **NVLink 72 架構**  
+  - 讓所有 GPU **共享記憶體（570 TB/s）**，降低推理延遲  
 
-3. AI 推理加速技術  
-Blackwell 架構在 AI 推理市場的需求預計 2027 年將超越 AI 訓練市場。Dynamo 推理最佳化技術可自動調整 NVLink 72 記憶體分配，並實現動態資源調度（Prefill + Decode 分離），使推理效能相較 Hopper 提升 40 倍。  
+- **數字孿生技術（Digital Twin）**  
+  - **Omniverse Blueprint** 模擬 AI 工廠建設  
+  - **提升冷卻效率**，最佳化網路拓撲  
 
-FP4（4-bit Floating Point）技術能效比 FP8 更高，推理效能增長 25 倍，有效降低資料中心功耗。AI 推理架構透過 Tensor Parallel、Expert Parallel 與 Pipeline Parallel 組合方式，提升大模型推理速度與計算效率。  
+- **AI 工廠 vs. 傳統數據中心**  
+  - **Hopper AI 工廠（100MW）推理產能：約 300M tokens/s**  
+  - **Blackwell AI 工廠（100MW）推理產能提升 25 倍**  
+  - **NVLink 72 + FP4** 進一步降低 AI 計算能耗  
 
-4. 矽光子技術（Silicon Photonics）  
-NVIDIA 推出全球首款 1.6 Tbps 矽光子 CPO（Co-Packaged Optics），搭載微環諧振調變器（MRM），比傳統 Alexander 矽光子技術更節能，能耗降低 10 倍，解決 AI 數據中心 180MW 光通訊瓶頸。  
+---
 
-NVIDIA CX9 SmartNIC 整合矽光子技術，支援 800G Ethernet，降低 AI 工廠內部數據傳輸功耗，進一步提升 AI 計算與數據交換效率。  
+### **3. AI 推理加速技術**  
+- **AI 推理 vs. 訓練市場變化**  
+  - **2027 年 AI 推理市場將超越 AI 訓練市場**  
 
-5. AI 計算市場影響  
-AI 晶片市場規模在 2024 年約為 650 億美元，預計 2027 年增長至 1500 億美元，年均增長率（CAGR）約 35%。AI 訓練市場雖然仍在成長，但推理市場 2027 年將超越訓練市場，市場規模預計達 800 億美元。  
+- **Dynamo 推理最佳化**  
+  - **自動調整 NVLink 72 記憶體分配**  
+  - **動態資源分配（Prefill + Decode 分離）**  
+  - **推理效能 vs. Hopper 提升 40 倍**  
 
-6. 投資與技術結論  
-Blackwell GPU 在 AI 推理市場領先，推理效能相較 Hopper 提升 40 倍。NVLink 72 架構降低 AI 工廠推理延遲，矽光子技術（1.6 Tbps CPO）有效解決 AI 數據中心能耗問題。AI 工廠技術提升使企業 IT 預算逐漸轉向 AI 領域。  
+- **FP4（4-bit Floating Point）技術**  
+  - **能效比 FP8 更高**  
+  - **推理效能增長 25 倍**  
+  - **有效降低資料中心功耗**  
 
-預計 2027 年 AI 推理市場將超越 AI 訓練市場，推動 AI 伺服器需求增長。NVIDIA 在 AI 推理、AI 工廠與矽光子技術領域的技術領先地位明確，未來 3-5 年內仍將主導 AI 計算市場。
+- **推理架構優化技術**  
+  - **Tensor Parallel + Expert Parallel**  
+  - **Pipeline Parallel** 提升大模型推理速度  
 
+---
 
+### **4. 矽光子技術（Silicon Photonics）**  
+- **全球首款 1.6 Tbps 矽光子 CPO（Co-Packaged Optics）**  
+  - **微環諧振調變器（MRM）**，比傳統 Alexander 技術 **能耗降低 10 倍**  
+
+- **解決 AI 數據中心光通訊瓶頸**  
+  - **180MW 矽光子通訊功耗問題**  
+
+- **NVIDIA CX9 SmartNIC**  
+  - **搭載矽光子技術**  
+  - **支援 800G Ethernet**，降低 AI 工廠內部數據傳輸功耗  
+
+---
+
+### **5. AI 計算市場影響**  
+- **AI 晶片市場規模增長**  
+  - **2024 年：650 億美元**  
+  - **2027 年：1500 億美元**（CAGR 35%）  
+
+- **AI 推理市場成長預測**  
+  - **2027 年推理市場將達 800 億美元**  
+  - **推理市場超越 AI 訓練市場**  
+
+---
+
+### **6. 技術結論**  
+✅ **Blackwell GPU 引領 AI 推理市場，推理效能 vs. Hopper 提升 40 倍**  
+✅ **NVLink 72 降低 AI 工廠推理延遲，提高推理效率**  
+✅ **矽光子技術（1.6 Tbps CPO）解決 AI 數據中心能耗問題**  
+✅ **AI 工廠技術提升，企業 IT 預算逐漸轉向 AI**  
+✅ **2027 年 AI 推理市場將超越 AI 訓練市場，推動 AI 伺服器需求**  
+
+🔥 **NVIDIA 在 AI 推理、AI 工廠、矽光子技術上取得技術領先，未來 3-5 年內仍將主導 AI 計算市場！**
