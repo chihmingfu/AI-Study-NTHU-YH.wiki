@@ -11,5 +11,6 @@
   - **Summary** [GTC-2025-summary](GTC-2025-summary) 
 
 - [🔗 NLP (TWIN) News 可訂閱電子報](https://www.language-technology.com/twin)  
+- [🔗 Generative AI at Oxford](https://www.ox.ac.uk/gen-ai)  
 
 ## 🔧 AI 工具與資源
