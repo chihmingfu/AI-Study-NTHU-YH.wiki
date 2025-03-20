@@ -12,5 +12,5 @@
 
 - [🔗 NLP (TWIN) News 可訂閱電子報](https://www.language-technology.com/twin)  
 - [🔗 Generative AI at Oxford](https://www.ox.ac.uk/gen-ai)  
-
+- [🔗 The AI Wars: How Artificial Intelligence (AI) is Transforming Our Learning and Thinking 華頓商學院分享](https://alumni.wharton.upenn.edu/webinars/technology/the-ai-wars-how-ai-is-transforming-our-learning-and-thinking/) 
 ## 🔧 AI 工具與資源
