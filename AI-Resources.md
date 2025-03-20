@@ -10,4 +10,6 @@
 - [🔗 GTC March 2025 Keynote with NVIDIA CEO Jensen Huang](https://www.youtube.com/watch?v=_waPvOwL9Z8)  
   - **Summary** [GTC-2025-summary](GTC-2025-summary) 
 
+- [🔗 NLP (TWIN) News](https://www.language-technology.com/twin)  
+
 ## 🔧 AI 工具與資源
