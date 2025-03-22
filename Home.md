@@ -13,6 +13,7 @@ This Wiki serves as a knowledge hub for sharing **AI-related insights, study not
 - 🎥 [AI Learning Resources](AI-Resources) | **AI 學習資源（影片、工具、文件）**
 - 🚀 [AI project experiences](AI-Project-Experiences) | **AI 應用實作經驗**
 - 🔬 [Technical discussions and implementations](Technical-Discussions) | **技術討論與應用實踐**
+- 📚 [月涵活動 ](演講摘要)
 
 活動初步規劃 (清大台達館601會議室)
 | 活動內容                                | 日期       | 星期     |
