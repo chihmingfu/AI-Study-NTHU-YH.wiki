@@ -14,4 +14,6 @@
   - **Week ending Friday 14th March 2025.**[This week in NLP](https://language-technology.com/so/a3PMeAkec?languageTag=en&cid=e9b9630c-7fa5-4e06-b145-18b212056423)
 - [🔗 Generative AI at Oxford](https://www.ox.ac.uk/gen-ai)  
 - [🔗 The AI Wars: How Artificial Intelligence (AI) is Transforming Our Learning and Thinking 華頓商學院分享](https://alumni.wharton.upenn.edu/webinars/technology/the-ai-wars-how-ai-is-transforming-our-learning-and-thinking/) 
+
+-[台大李宏毅AI公開課](https://speech.ee.ntu.edu.tw/~hylee/genai/2024-spring.php)
 ## 🔧 AI 工具與資源
