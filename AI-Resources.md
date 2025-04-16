@@ -10,6 +10,8 @@
 - [🔗 GTC March 2025 Keynote with NVIDIA CEO Jensen Huang](https://www.youtube.com/watch?v=_waPvOwL9Z8)  
   - **Summary** [GTC-2025-summary](GTC-2025-summary) 
   - **Summary** [NVIDIA 在 AI 推論市場的最大優勢](GTC-2025-inference-summary) 
+- [🔗 理解Transformer nanoGPT](https://github.com/karpathy/nanoGPT)
+  - **Summary** [nanoGPT概念整理] (nanoGPT-summary)
 
 - [🔗 NLP (TWIN) News 可訂閱電子報](https://www.language-technology.com/twin)  
   - **Week ending Friday 14th March 2025.**[This week in NLP](https://language-technology.com/so/a3PMeAkec?languageTag=en&cid=e9b9630c-7fa5-4e06-b145-18b212056423)
