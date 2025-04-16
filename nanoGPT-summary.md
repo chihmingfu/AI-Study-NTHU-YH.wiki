@@ -63,9 +63,10 @@ return logits, loss
 
 
 ```
-## 自注意力中 Q, K, V 的生成
----
 
+---
+## 自注意力中 Q, K, V 的生成
+```python
 # x 的形狀為 (B, T, n_embd)
 # Step 1: 線性映射一次生成 Q, K, V（每個為 B x T x n_embd）
 q, k, v = self.c_attn(x).split(self.n_embd, dim=2)
@@ -88,3 +89,4 @@ y = y.transpose(1, 2).contiguous().view(B, T, n_embd)
 y = self.resid_dropout(self.c_proj(y))
 
 return y
+```
