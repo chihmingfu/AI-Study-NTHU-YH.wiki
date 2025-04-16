@@ -26,7 +26,7 @@ Linear → logits（vocab 大小的預測分數）
 [訓練] 計算 loss
 [推理] 選擇下一個 token → 產生文字
 
----
+```
 ## 🧠 Transformer 推理流程示意 (nanoGPT 為例)
 
 ```python
@@ -60,6 +60,8 @@ else:
     loss = None
 
 return logits, loss
+
+'''
 ---
 ## 自注意力中 Q, K, V 的生成
 # x 的形狀為 (B, T, n_embd)
