@@ -13,7 +13,7 @@
 
 - [🔗 理解Transformer nanoGPT](https://github.com/karpathy/nanoGPT)
   - **Summary** [nanoGPT概念整理](nanoGPT-summary)
-  - [Let's build GPT: from scratch, in code, spelled out.](https://www.youtube.com/watch?v=kCc8FmEb1nY)
+  - **Youtube影片** [Let's build GPT: from scratch, in code, spelled out.](https://www.youtube.com/watch?v=kCc8FmEb1nY)
 
 - [🔗 NLP (TWIN) News 可訂閱電子報](https://www.language-technology.com/twin)  
   - **Week ending Friday 14th March 2025.**[This week in NLP](https://language-technology.com/so/a3PMeAkec?languageTag=en&cid=e9b9630c-7fa5-4e06-b145-18b212056423)
