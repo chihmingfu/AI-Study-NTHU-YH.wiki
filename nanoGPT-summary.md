@@ -61,9 +61,11 @@ else:
 
 return logits, loss
 
-'''
----
+
+```
 ## 自注意力中 Q, K, V 的生成
+---
+
 # x 的形狀為 (B, T, n_embd)
 # Step 1: 線性映射一次生成 Q, K, V（每個為 B x T x n_embd）
 q, k, v = self.c_attn(x).split(self.n_embd, dim=2)
