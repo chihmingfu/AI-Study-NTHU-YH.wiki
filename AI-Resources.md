@@ -23,5 +23,5 @@
 - [🔗 Generative AI at Oxford](https://www.ox.ac.uk/gen-ai)  
 - [🔗 The AI Wars: How Artificial Intelligence (AI) is Transforming Our Learning and Thinking 華頓商學院分享](https://alumni.wharton.upenn.edu/webinars/technology/the-ai-wars-how-ai-is-transforming-our-learning-and-thinking/) 
 - [🔗 台大李宏毅生成式AI公開課](https://speech.ee.ntu.edu.tw/~hylee/genai/2024-spring.php)
-- [🔗 Independent analysis of AI models and API providers] (https://artificialanalysis.ai/)
+- [🔗 Independent analysis of AI models and API providers](https://artificialanalysis.ai/)
 ## 🔧 AI 工具與資源
